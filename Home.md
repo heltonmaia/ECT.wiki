@@ -1,4 +1,5 @@
-NeuroRaspi Tracking
+# NeuroRaspi Tracking
+
 - Introduction
 
 - Code information
