@@ -1,1 +1,6 @@
-Welcome to the ECT wiki!
+NeuroRaspi Tracking
+- Introduction
+
+- Code information
+
+- Results
