@@ -1,4 +1,8 @@
-# NeuroRaspi Tracking
+# Projects
+
+## Cluster with RaspiBerry
+
+## NeuroRaspi Tracking
 
 ### Introduction
 This project aims to develop computational techniques for rodent tracking during behavioral neuroscience experiments.
